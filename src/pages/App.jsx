@@ -14,6 +14,7 @@ import HRDepartments from './HRDepartments.jsx';
 import HRDesignations from './HRDesignations.jsx';
 import HRTeams from './HRTeams.jsx';
 import HRAssets from './HRAssets';
+import HRProjects from './HRProjects.jsx';
 
 function App() {
     return (
@@ -52,7 +53,7 @@ function App() {
 
                 <Route
                     path="projects"
-                    element={<h1>Projects</h1>}
+                    element={<HRProjects />}
                 />
 
                 <Route
