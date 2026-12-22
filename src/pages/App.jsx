@@ -8,7 +8,6 @@ import EmployeeDashboard from './EmployeeDashboard.jsx';
 
 import Layout from '../components/Layout.jsx';
 import ProtectedRoute from '../components/ProtectedRoute.jsx';
-import { logout } from '../services/auth';
 import HREmployees from './HREmployees.jsx';
 import HRDepartments from './HRDepartments.jsx';
 import HRDesignations from './HRDesignations.jsx';
