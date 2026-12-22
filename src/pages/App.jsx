@@ -1,6 +1,8 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
 
 import Login from './login.jsx';
+import Activate from './Activate.jsx';
+import { MyProfile, MyTeam, MyProjects, MyAssets } from './EmployeePages.jsx';
 import ForgotPassword from './ForgotPassword.jsx';
 
 import HRDashboard from './HRDashboard.jsx';
@@ -22,6 +24,7 @@ function App() {
 
             {/* Public pages */}
             <Route path="/login" element={<Login />} />
+            <Route path="/activate" element={<Activate />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
 
 
@@ -81,22 +84,22 @@ function App() {
 
                 <Route
                     path="profile"
-                    element={<h1>My Profile</h1>}
+                    element={<MyProfile />}
                 />
 
                 <Route
                     path="team"
-                    element={<h1>My Team</h1>}
+                    element={<MyTeam />}
                 />
 
                 <Route
                     path="projects"
-                    element={<h1>My Projects</h1>}
+                    element={<MyProjects />}
                 />
 
                 <Route
                     path="assets"
-                    element={<h1>My Assets</h1>}
+                    element={<MyAssets />}
                 />
             </Route>
 
