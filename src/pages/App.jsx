@@ -1,6 +1,7 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
 
 import Login from './login.jsx';
+import ActivateAccount from './ActivateAccount.jsx';
 import ForgotPassword from './ForgotPassword.jsx';
 
 import HRDashboard from './HRDashboard.jsx';
@@ -21,6 +22,7 @@ function App() {
 
             {/* Public pages */}
             <Route path="/login" element={<Login />} />
+            <Route path="/activate" element={<ActivateAccount />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
 
 
