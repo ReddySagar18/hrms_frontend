@@ -1,6 +1,8 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
 
 import Login from './login.jsx';
+import Activate from './Activate.jsx';
+import { MyProfile, MyTeam, MyProjects, MyAssets } from './EmployeePages.jsx';
 import ForgotPassword from './ForgotPassword.jsx';
 
 import HRDashboard from './HRDashboard.jsx';
@@ -8,6 +10,7 @@ import EmployeeDashboard from './EmployeeDashboard.jsx';
 
 import Layout from '../components/Layout.jsx';
 import ProtectedRoute from '../components/ProtectedRoute.jsx';
+import { logout } from '../services/auth';
 import HREmployees from './HREmployees.jsx';
 import HRDepartments from './HRDepartments.jsx';
 import HRDesignations from './HRDesignations.jsx';
@@ -21,6 +24,7 @@ function App() {
 
             {/* Public pages */}
             <Route path="/login" element={<Login />} />
+            <Route path="/activate" element={<Activate />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
 
 

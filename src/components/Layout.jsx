@@ -1,5 +1,5 @@
 
-import { Link, Outlet } from 'react-router-dom';
+import { NavLink, Outlet } from 'react-router-dom';
 import { logout } from '../services/auth';
 
 function Layout({ role }) {
@@ -49,13 +49,13 @@ function Layout({ role }) {
                 <aside className="sidebar">
                     <nav>
                         {navigationItems.map((item) => (
-                            <Link
+                            <NavLink
                                 key={item.path}
                                 to={item.path}
                                 className="sidebar-link"
                             >
                                 {item.label}
-                            </Link>
+                            </NavLink>
                         ))}
                     </nav>
                 </aside>
